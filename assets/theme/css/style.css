@@ -114,8 +114,8 @@ span,
 p,
 a {
   line-height: 1;
-  word-break: break-word;
-  word-wrap: break-word;
+  /* word-break: break-word;
+  word-wrap: break-word; */
   font-weight: 400;
 }
 
