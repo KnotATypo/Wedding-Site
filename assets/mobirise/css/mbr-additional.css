@@ -982,6 +982,110 @@ a {
 .cid-vAgIxhQYXD .mbr-section-subtitle {
   text-align: center;
 }
+.cid-vAgIxhQYXD {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+.cid-vAgIxhQYXD .title {
+  margin-bottom: 3rem !important;
+}
+.cid-vAgIxhQYXD .mbr-section-title {
+  color: #17151b;
+  text-align: center;
+}
+.cid-vAgIxhQYXD .evening-timeline {
+  position: relative;
+}
+.cid-vAgIxhQYXD .evening-timeline::before {
+  position: absolute;
+  top: 1.5rem;
+  bottom: 1.5rem;
+  left: 1.35rem;
+  width: 2px;
+  background-color: rgba(91, 108, 143, 0.65);
+  content: "";
+}
+.cid-vAgIxhQYXD .evening-timeline .item {
+  position: relative;
+  padding: 0 0 0 3rem;
+}
+.cid-vAgIxhQYXD .evening-timeline .item::before {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 0.82rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background-color: #667b9e;
+  box-shadow: 0 0 0 1px rgba(91, 108, 143, 0.35);
+  content: "";
+  transform: translateY(-50%);
+}
+.cid-vAgIxhQYXD .evening-timeline .item-wrapper {
+  display: flex;
+  align-items: center;
+  min-height: 7rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem 2rem;
+  border-radius: 3rem !important;
+  background-color: rgba(255, 255, 255, 0.92);
+}
+.cid-vAgIxhQYXD .evening-timeline .card-box {
+  display: grid;
+  grid-template-columns: minmax(10rem, 0.3fr) 1fr;
+  align-items: center;
+  gap: 1rem;
+}
+.cid-vAgIxhQYXD .evening-timeline .card-title {
+  margin: 0 !important;
+  color: #5b6c8f;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+.cid-vAgIxhQYXD .evening-timeline .card-text {
+  margin: 0 !important;
+  color: #333;
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+@media (max-width: 767px) {
+  .cid-vAgIxhQYXD {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+  .cid-vAgIxhQYXD .title {
+    margin-bottom: 2rem !important;
+  }
+  .cid-vAgIxhQYXD .evening-timeline::before {
+    left: 0.85rem;
+  }
+  .cid-vAgIxhQYXD .evening-timeline .item {
+    padding-left: 2rem;
+  }
+  .cid-vAgIxhQYXD .evening-timeline .item::before {
+    left: 0.32rem;
+    width: 1rem;
+    height: 1rem;
+  }
+  .cid-vAgIxhQYXD .evening-timeline .item-wrapper {
+    min-height: 0;
+    margin-bottom: 1rem;
+    padding: 1.1rem 1.25rem;
+    border-radius: 1.75rem !important;
+  }
+  .cid-vAgIxhQYXD .evening-timeline .card-box {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+  .cid-vAgIxhQYXD .evening-timeline .card-title {
+    font-size: 1.45rem;
+  }
+  .cid-vAgIxhQYXD .evening-timeline .card-text {
+    font-size: 1rem;
+  }
+}
 .cid-vAgC1koNys {
   padding-top: 6rem;
   padding-bottom: 6rem;
