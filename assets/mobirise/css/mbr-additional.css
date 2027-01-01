@@ -1,6 +1,3 @@
-.btn {
-  border-width: 2px;
-}
 img,
 .card-wrap,
 .card-wrapper,
@@ -18,7 +15,8 @@ img,
   overflow: hidden;
 }
 body {
-  font-family: Inter Tight;
+  font-family: 'Inter Tight', sans-serif;
+  overflow-x: hidden;
 }
 .display-1 {
   font-family: 'Inter Tight', sans-serif;
@@ -128,6 +126,7 @@ body {
 .btn {
   padding: 1.25rem 2rem;
   border-radius: 4px;
+  border-width: 2px;
 }
 @media (max-width: 767px) {
   .btn {
@@ -745,9 +744,6 @@ iframe.lazy-placeholder,
 section.lazy-placeholder:after {
   opacity: 0.5;
 }
-body {
-  overflow-x: hidden;
-}
 a {
   transition: color 0.6s;
 }
@@ -848,18 +844,12 @@ a {
 @media (max-width: 991px) {
   .cid-vBBghfkaYD .image-wrapper {
     margin-bottom: 1rem;
+    padding: 1rem;
   }
 }
 .cid-vBBghfkaYD .row {
   flex-direction: row-reverse;
-}
-.cid-vBBghfkaYD .row {
   align-items: center;
-}
-@media (max-width: 991px) {
-  .cid-vBBghfkaYD .image-wrapper {
-    padding: 1rem;
-  }
 }
 @media (min-width: 992px) {
   .cid-vBBghfkaYD .text-wrapper {
@@ -932,18 +922,12 @@ a {
 @media (max-width: 991px) {
   .cid-vvwC1YuI5M .image-wrapper {
     margin-bottom: 1rem;
+    padding: 1rem;
   }
 }
 .cid-vvwC1YuI5M .row {
   flex-direction: row-reverse;
-}
-.cid-vvwC1YuI5M .row {
   align-items: center;
-}
-@media (max-width: 991px) {
-  .cid-vvwC1YuI5M .image-wrapper {
-    padding: 1rem;
-  }
 }
 @media (min-width: 992px) {
   .cid-vvwC1YuI5M .text-wrapper {
@@ -960,8 +944,6 @@ a {
   text-align: center;
 }
 .cid-vAgIxhQYXD {
-  padding-top: 6rem;
-  padding-bottom: 6rem;
   background-image: url("../../../assets/images/mbr-1920x1442.jpg");
 }
 .cid-vAgIxhQYXD .mbr-fallback-image.disabled {
@@ -978,6 +960,7 @@ a {
 }
 .cid-vAgIxhQYXD .mbr-section-title {
   text-align: center;
+  color: #17151b;
 }
 .cid-vAgIxhQYXD .mbr-section-subtitle {
   text-align: center;
@@ -988,10 +971,6 @@ a {
 }
 .cid-vAgIxhQYXD .title {
   margin-bottom: 3rem !important;
-}
-.cid-vAgIxhQYXD .mbr-section-title {
-  color: #17151b;
-  text-align: center;
 }
 .cid-vAgIxhQYXD .evening-timeline {
   position: relative;
@@ -1094,7 +1073,6 @@ a {
 .cid-vAgC1koNys img,
 .cid-vAgC1koNys .item-img {
   width: 100%;
-  height: 100%;
   height: 300px;
   object-fit: cover;
 }
@@ -1121,12 +1099,10 @@ a {
   display: flex;
   flex-direction: column;
   height: 100%;
+  padding: 2.25rem;
 }
 .cid-vAgC1koNys .item-wrapper .item-footer {
   margin-top: auto;
-}
-.cid-vAgC1koNys .item-wrapper .item-content {
-  padding: 2.25rem;
 }
 @media (min-width: 992px) and (max-width: 1200px) {
   .cid-vAgC1koNys .item-wrapper .item-content {
